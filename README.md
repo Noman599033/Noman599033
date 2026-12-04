@@ -110,9 +110,7 @@
 <p align="center">
   <img src="https://quotes-github-readme.vercel.app/api?type=vertical&theme=light" width="400" height="200" alt="Random Dev Quote" />
 </p>
-
 ---
-
 <!--- visit count --->
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Noman599033&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" />
