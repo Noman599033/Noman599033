@@ -5,7 +5,6 @@
 
 <br/>
 
-
 <!--- title --->
 <div align="center">
   <h1>Hi 👋, I'm Md. Abdullah-Al-Noman</h1>
