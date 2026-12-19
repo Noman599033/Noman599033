@@ -12,6 +12,7 @@
     <img src="https://readme-typing-svg.demolab.com?font=Montserrat&weight=500&size=24&pause=1000&color=2B90FF&center=true&vCenter=true&width=580&lines=Software+Engineer+%40+CNS+Limited;Full-Stack+Developer+(Laravel+%26+React);3%2B+Years+Building+Enterprise+Web+Apps;Exploring+Next.js%2C+TypeScript+%26+Modern+Web" alt="Typing SVG" />
   </a>
 </div>
+
 <br/>
 
 <!--- about --->
