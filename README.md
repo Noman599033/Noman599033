@@ -46,7 +46,6 @@
     <img src="https://img.shields.io/badge/Portfolio-2563EB?style=for-the-badge&logo=google-chrome&logoColor=white" alt="Portfolio" height="36" />
   </a>
 </p>
-
 <br/>
 
 <!--- technology --->
